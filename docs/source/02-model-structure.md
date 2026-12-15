@@ -7,7 +7,7 @@ The overall model characteristics such as base year, time periods, regions, time
 
 - Regions: NO1, NO2, NO3, NO4, NO5 (The five Norwegian electricity spot price regions); five offshore regions: Nordavind, Nordvest, Vestavind1, Vestavind2 and Sørvest; and five Oil & Gas (O&G) regions: P1, P2, P3, P4 and P5 (see {numref}`fig-regions-included-ife-times-norway`)
 
-- Start year: 2018
+- Start year:  2018
 
 - Time slices (see {numref}`fig-time-slice-tree-ife-times`)
 
